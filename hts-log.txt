@@ -1,0 +1,20 @@
+HTTrack3.52-0 launched on Tue, 08 Dec 2026 18:47:32 at https://ecardcutter.com/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(httrack -O1 "/storage/emulated/0/HTTrack/Websites/print portal" https://ecardcutter.com/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar -%k -%P -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l en,* -u1 -s2 -%s -%u -%f -D -a -K0 -H0 -p3 -N0 )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:48:29	Info: 	Retry after error -4 (Incorrect length (45555 Bytes, 106878 expected)) at link https://ecardcutter.com/icons/og/voter.png (from https://ecardcutter.com/crop-voter.html)
+18:48:29	Error: 	"Not Found" (404) at link https://ecardcutter.com/legacy/build/pdf.js (from https://assets.ecardcutter.com/js/4cb55cd229.js)
+18:48:29	Error: 	"Not Found" (404) at link https://ecardcutter.com/legacy/build/pdf.worker.js (from https://assets.ecardcutter.com/js/4cb55cd229.js)
+18:48:29	Error: 	"Not Found" (404) at link https://ecardcutter.com/dist/ort.wasm-core.min.js (from https://assets.ecardcutter.com/js/4cb55cd229.js)
+18:48:29	Error: 	"Not Found" (404) at link https://ecardcutter.com/dist/ort-wasm-simd.wasm (from https://assets.ecardcutter.com/js/4cb55cd229.js)
+18:48:29	Error: 	"Not Found" (404) at link https://ecardcutter.com/dist/ort-wasm.wasm (from https://assets.ecardcutter.com/js/4cb55cd229.js)
+18:48:29	Error: 	"Not Found" (404) at link https://ecardcutter.com/npm/ (from https://assets.ecardcutter.com/js/4cb55cd229.js)
+18:48:29	Error: 	"Not Found" (404) at link https://ecardcutter.com/word/document.xml (from https://assets.ecardcutter.com/js/4cb55cd229.js)
+
+HTTrack Website Copier/3.52-0 mirror complete in 58 seconds : 126 links scanned, 117 files written (6379450 bytes overall) [5063884 bytes received at 87308 bytes/sec], 5546608 bytes transferred using HTTP compression in 85 files, ratio 69%, 8.4 requests per connection
+(7 errors, 0 warnings, 1 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)

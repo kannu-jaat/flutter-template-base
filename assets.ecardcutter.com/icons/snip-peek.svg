@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 40 192 96" width="240" height="120" class="sv-snip-peek" role="img" aria-labelledby="snip-peek-t">
+<title id="snip-peek-t">Snip, peeking over the edge</title>
+<defs>
+<linearGradient id="snip-peek-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b80f3"/><stop offset="1" stop-color="#1f4cc6"/></linearGradient>
+<linearGradient id="snip-peek-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd256"/><stop offset="1" stop-color="#f29a00"/></linearGradient>
+<linearGradient id="snip-peek-steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9c4d8"/></linearGradient>
+<radialGradient id="snip-peek-cheek"><stop offset="0" stop-color="#ff8fab" stop-opacity=".85"/><stop offset="1" stop-color="#ff8fab" stop-opacity="0"/></radialGradient>
+<clipPath id="snip-peek-card"><rect x="44" y="58" width="152" height="110" rx="22"/></clipPath>
+<clipPath id="snip-peek-eyeL"><ellipse cx="98" cy="106" rx="14" ry="16"/></clipPath>
+<clipPath id="snip-peek-eyeR"><ellipse cx="142" cy="106" rx="14" ry="16"/></clipPath>
+</defs>
+<style>.sv-snip-peek *{transform-box:view-box}.sv-snip-peek .hand,.sv-snip-peek .blade-a,.sv-snip-peek .blade-b,.sv-snip-peek .badge,.sv-snip-peek .tw,.sv-snip-peek .z,.sv-snip-peek .bit,.sv-snip-peek .conf,.sv-snip-peek .fan,.sv-snip-peek .shadow{transform-origin:0 0}.sv-snip-peek .cheek{transform-box:fill-box;transform-origin:center}.sv-snip-peek .eye{animation:sv-snip-peek-blink 5s infinite}.sv-snip-peek .eye-l{transform-origin:98px 106px}.sv-snip-peek .eye-r{transform-origin:142px 106px}@keyframes sv-snip-peek-blink{0%,14%,19%,100%{transform:scaleY(1)}16.5%{transform:scaleY(.08)}}@media (prefers-reduced-motion:reduce){.sv-snip-peek *{animation:none!important}}.sv-snip-peek .rise{animation:sv-snip-peek-rise 8s ease-in-out infinite}@keyframes sv-snip-peek-rise{0%,6%{transform:translateY(64px)}12%{transform:translateY(-3px)}15%,80%{transform:translateY(0)}83%{transform:translateY(-2px)}90%,100%{transform:translateY(64px)}}.sv-snip-peek .grip{animation:sv-snip-peek-grip 8s ease-out infinite}@keyframes sv-snip-peek-grip{0%{transform:translateY(16px)}4%,92%{transform:translateY(0)}96%,100%{transform:translateY(16px)}}.sv-snip-peek .look{animation:sv-snip-peek-scan 8s ease-out infinite}@keyframes sv-snip-peek-scan{0%,24%{transform:translate(0,0)}26%,40%{transform:translate(-4px,-1px)}42%,58%{transform:translate(4px,-1px)}60%,100%{transform:translate(0,0)}}</style>
+<g class="rise"><g clip-path="url(#snip-peek-card)">
+<rect x="44" y="58" width="152" height="110" fill="url(#snip-peek-body)"/>
+<rect x="44" y="58" width="152" height="20" fill="#6f9cf8"/>
+<rect x="44" y="77" width="152" height="2" fill="#10225e" opacity=".14"/>
+<path d="M62 67.5h40" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity=".5"/>
+<circle cx="168" cy="67.5" r="3" fill="#ffffff" opacity=".24"/><circle cx="178" cy="67.5" r="3" fill="#ffffff" opacity=".4"/>
+<rect x="58" y="145" width="40" height="6" rx="3" fill="#a9c2ff" opacity=".75"/>
+<rect x="58" y="155" width="26" height="6" rx="3" fill="#a9c2ff" opacity=".5"/>
+<circle cx="178" cy="152" r="7.5" fill="url(#snip-peek-gold)" stroke="#10225e" stroke-width="2"/>
+<path d="M174.6 150.2q3.4-3.2 6.8 0" fill="none" stroke="#fff6cf" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="47.5" y="61.5" width="145" height="103" rx="18.5" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.6"/>
+</g>
+<rect x="44" y="58" width="152" height="110" rx="22" fill="none" stroke="#10225e" stroke-width="3.5"/>
+<g class="eye eye-l"><ellipse cx="98" cy="106" rx="14" ry="16" fill="#ffffff"/><g clip-path="url(#snip-peek-eyeL)"><g transform="translate(1.5 2)"><g class="look"><circle cx="98" cy="106" r="8.5" fill="#2c5ad6"/><circle cx="98" cy="106" r="5.4" fill="#13204d"/><circle cx="100.8" cy="102.4" r="2.8" fill="#ffffff"/><circle cx="95.4" cy="108.8" r="1.3" fill="#ffffff" opacity=".85"/></g></g></g><ellipse cx="98" cy="106" rx="14" ry="16" fill="none" stroke="#10225e" stroke-width="3"/></g>
+<g class="eye eye-r"><ellipse cx="142" cy="106" rx="14" ry="16" fill="#ffffff"/><g clip-path="url(#snip-peek-eyeR)"><g transform="translate(1.5 2)"><g class="look"><circle cx="142" cy="106" r="8.5" fill="#2c5ad6"/><circle cx="142" cy="106" r="5.4" fill="#13204d"/><circle cx="144.8" cy="102.4" r="2.8" fill="#ffffff"/><circle cx="139.4" cy="108.8" r="1.3" fill="#ffffff" opacity=".85"/></g></g></g><ellipse cx="142" cy="106" rx="14" ry="16" fill="none" stroke="#10225e" stroke-width="3"/></g>
+<ellipse class="cheek" cx="82" cy="130" rx="11" ry="7" fill="url(#snip-peek-cheek)"/><ellipse class="cheek" cx="158" cy="130" rx="11" ry="7" fill="url(#snip-peek-cheek)"/>
+<path d="M110 127q10 12 20 0z" fill="#13204d" stroke="#13204d" stroke-width="2.5" stroke-linejoin="round"/><path d="M114.5 131.5q5.5 4.5 11 0" fill="#ff6f91"/>
+</g>
+<g class="grip"><circle cx="72" cy="131" r="8.5" fill="#ffffff" stroke="#10225e" stroke-width="3"/><path d="M68.17 134.23q3.83 2.55 7.22-2.72" fill="none" stroke="#cdd8f3" stroke-width="2" stroke-linecap="round"/>
+<circle cx="168" cy="131" r="8.5" fill="#ffffff" stroke="#10225e" stroke-width="3"/><path d="M164.18 134.23q3.83 2.55 7.22-2.72" fill="none" stroke="#cdd8f3" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>

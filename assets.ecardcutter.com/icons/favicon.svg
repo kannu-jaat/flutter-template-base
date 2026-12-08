@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+<defs><linearGradient id="favicon-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b80f3"/><stop offset="1" stop-color="#1f4cc6"/></linearGradient>
+<clipPath id="favicon-c"><rect x="1.5" y="4.5" width="29" height="23" rx="5.5"/></clipPath></defs>
+<g clip-path="url(#favicon-c)"><rect x="1.5" y="4.5" width="29" height="23" fill="url(#favicon-b)"/><rect x="1.5" y="4.5" width="29" height="5.6" fill="#6f9cf8"/></g>
+<rect x="1.5" y="4.5" width="29" height="23" rx="5.5" fill="none" stroke="#10225e" stroke-width="1.5"/>
+<ellipse cx="11.6" cy="16.8" rx="3.7" ry="4.3" fill="#ffffff" stroke="#10225e" stroke-width="1"/>
+<ellipse cx="20.4" cy="16.8" rx="3.7" ry="4.3" fill="#ffffff" stroke="#10225e" stroke-width="1"/>
+<circle cx="12.2" cy="17.5" r="2.15" fill="#13204d"/><circle cx="21" cy="17.5" r="2.15" fill="#13204d"/>
+<circle cx="12.9" cy="16.6" r=".75" fill="#ffffff"/><circle cx="21.7" cy="16.6" r=".75" fill="#ffffff"/>
+<path d="M14 22.4q2 2.2 4 0z" fill="#13204d" stroke="#13204d" stroke-width=".9" stroke-linejoin="round"/>
+<circle cx="26" cy="23.6" r="1.9" fill="#ffc21a" stroke="#10225e" stroke-width=".8"/>
+</svg>
