@@ -1,0 +1,60 @@
+name: Replace E-Card Cutter Branding
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  replace-branding:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Replace text in all HTML files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          old_text = "E-Card Cutter"
+          new_text = "𝐊𝐚𝐧𝐧𝐮 𝐉𝐚𝐚𝐭 𝐏𝐫𝐢𝐧𝐭 𝐏𝐨𝐫𝐭𝐚𝐥"
+
+          changed_files = 0
+          replacements = 0
+
+          for path in Path(".").rglob("*.html"):
+              if ".git" in path.parts:
+                  continue
+
+              try:
+                  original = path.read_text(encoding="utf-8")
+              except UnicodeDecodeError:
+                  print(f"Skipped non-UTF-8 file: {path}")
+                  continue
+
+              count = original.count(old_text)
+              if count:
+                  path.write_text(original.replace(old_text, new_text), encoding="utf-8")
+                  changed_files += 1
+                  replacements += count
+                  print(f"Updated {path}: {count} replacement(s)")
+
+          print(f"\nFinished: {replacements} replacement(s) in {changed_files} HTML file(s).")
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html'
+
+          if git diff --cached --quiet; then
+            echo "No matching text found; nothing to commit."
+          else
+            git commit -m "Replace E-Card Cutter branding"
+            git push
+          fi
+          
